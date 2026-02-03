@@ -1,0 +1,21 @@
+Create a react webapp for invitation. 
+
+Add animations for page transitions accordingly.
+Use this background image for all the pages, can tweek some part of it if needed : /Users/akashyadav/Documents/Projects/Images/background.png
+
+Page 1:
+- Add a initial screen with a button to start the invitation. 
+- refer this image : /Users/akashyadav/Documents/Projects/Images/page1.png
+
+Page 2:
+- refer this image : /Users/akashyadav/Documents/Projects/Images/page2.png
+
+Page 3:
+- there are 5 cards which will be clickable and redirected to specific page. and on each card there will be a button to go back to the home page.
+- Card1 : (Haldi Ceremony) refer this image : /Users/akashyadav/Documents/Projects/Images/haldi.png
+- Card2 : (Ganesh Ceremony) refer this image : /Users/akashyadav/Documents/Projects/Images/ganesh.png
+- Card3 : (Sangeet Ceremony) refer this image : /Users/akashyadav/Documents/Projects/Images/sangeet.png
+- Card4 : (Preeti Bhoj) refer this image : /Users/akashyadav/Documents/Projects/Images/preetibhoj.png
+- Card5 : (Reception Ceremony) refer this image : /Users/akashyadav/Documents/Projects/Images/reception.png
+
+And finally a Thank you page with a button to go back to the home page.
