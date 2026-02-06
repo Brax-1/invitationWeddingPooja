@@ -3,12 +3,13 @@ import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 
 const events = [
-    { id: 'ganesh', title: 'गणेश पूजन' },
-    { id: 'haldi', title: 'हल्दी समारोह' },
-    { id: 'sangeet', title: 'संगीत संध्या' },
-    { id: 'preetibhoj', title: 'प्रीति भोज' },
-    { id: 'reception', title: 'बारात प्रस्थान' },
+    { id: 'baan', title: 'बान' },
+    { id: 'lagna', title: 'लगन' },
+    { id: 'sangeet', title: 'महिला संगीत' },
+    { id: 'baraat', title: 'बारात आगमन' },
+    { id: 'bidai', title: 'बिदाई' },
 ];
+
 
 const EventsPage = () => {
     const navigate = useNavigate();

@@ -2,18 +2,18 @@ import React from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { ArrowLeft } from 'lucide-react';
-import haldiImg from '../assets/haldi.png';
-import ganeshImg from '../assets/ganesh.png';
+import baanImg from '../assets/baan.png';
+import lagnaImg from '../assets/lagan.png';
 import sangeetImg from '../assets/sangeet.png';
-import preetibhojImg from '../assets/preetibhoj.png';
-import receptionImg from '../assets/reception.png';
+import agmanImg from '../assets/agman.png';
+import vidaiImg from '../assets/vidai.png';
 
 const ceremonyData = {
-    haldi: { title: 'हल्दी समारोह', image: haldiImg, desc: 'प्यार और सुनहरे रंगों की एक परंपरा।' },
-    ganesh: { title: 'गणेश पूजन', image: ganeshImg, desc: 'एक सुंदर शुरुआत के लिए ईश्वर का आशीर्वाद।' },
-    sangeet: { title: 'संगीत संध्या', image: sangeetImg, desc: 'नृत्य, संगीत और मिलन का जश्न।' },
-    preetibhoj: { title: 'प्रीति भोज', image: preetibhojImg, desc: 'खुशियों और अपनेपन की दावत।' },
-    reception: { title: 'स्वागत समारोह', image: receptionImg, desc: 'नवदंपति के स्वागत के लिए भव्य उत्सव।' },
+    baan: { title: 'बान', image: baanImg, desc: 'प्यार और सुनहरे रंगों की एक परंपरा।' },
+    lagna: { title: 'लगन', image: lagnaImg, desc: 'एक सुंदर शुरुआत के लिए ईश्वर का आशीर्वाद।' },
+    sangeet: { title: 'महिला संगीत', image: sangeetImg, desc: 'नृत्य, संगीत और मिलन का जश्न।' },
+    baraat: { title: 'बारात आगमन', image: agmanImg, desc: 'खुशियों और अपनेपन की दावत।' },
+    bidai: { title: 'बिदाई', image: vidaiImg, desc: 'महिलाओं के लिए एक भव्य उत्सव।' },
 };
 
 const CeremonyPage = () => {
@@ -37,7 +37,7 @@ const CeremonyPage = () => {
                 className="glass-panel ceremony-details-panel"
             >
                 <p className="ceremony-description">
-                    "{ceremony.desc}"
+                    {ceremony.desc}
                 </p>
 
                 <button
